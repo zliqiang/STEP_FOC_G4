@@ -1,0 +1,4 @@
+D:/code/STEP_FOC/STEP_FOC_CLION/cmake-build-debug/CMakeFiles/STEP_FOC_G4.elf.dir
+D:/code/STEP_FOC/STEP_FOC_CLION/cmake-build-debug/CMakeFiles/flash_custom.dir
+D:/code/STEP_FOC/STEP_FOC_CLION/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/code/STEP_FOC/STEP_FOC_CLION/cmake-build-debug/CMakeFiles/rebuild_cache.dir

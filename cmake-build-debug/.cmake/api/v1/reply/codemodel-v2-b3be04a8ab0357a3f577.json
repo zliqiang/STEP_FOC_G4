@@ -1,0 +1,69 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.31"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "STEP_FOC_G4",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "STEP_FOC_G4.elf::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-STEP_FOC_G4.elf-Debug-6d94eda8c817a72f65e7.json",
+					"name" : "STEP_FOC_G4.elf",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "flash_custom::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-flash_custom-Debug-4b60ee88f4bc6e38e77e.json",
+					"name" : "flash_custom",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/code/STEP_FOC/STEP_FOC_CLION/cmake-build-debug",
+		"source" : "D:/code/STEP_FOC/STEP_FOC_CLION"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
